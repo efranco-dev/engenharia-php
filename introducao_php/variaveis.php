@@ -14,6 +14,6 @@ echo "<br>Nome 1: " . $nomes[0];
 $ufs = array("AC" => "Acre", "SP" => "São Paulo");
 echo '<br>UF 1: ' . $ufs["AC"];
 $nomes2 = ["AC" => "Acre", "SP" => "São Paulo"];
-echo '<br>Nome 2: ' . $nomes2["SP"]; 
+echo '<br>Nome 2: ' . $nomes2["SP"];
 
 
